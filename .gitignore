@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+runs/
+third_party/
+*.pt
+*.pth
+*.log
